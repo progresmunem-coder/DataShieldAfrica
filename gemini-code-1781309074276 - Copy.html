@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataShield Africa | Practical Privacy. Trusted Compliance.</title>
+    <meta name="description" content="Data Protection & Privacy Compliance Solutions for African Organizations. Achieve GDPR, ISO 27701, and local compliance.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0A2540',
+                            teal: '#00A3A3',
+                            gold: '#F4B942',
+                            lightGrey: '#F8FAFC',
+                            darkGrey: '#334155'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #334155; }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(10, 37, 64, 0.95) 0%, rgba(10, 37, 64, 0.85) 100%), 
+                        url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-white antialiased selection:bg-brand-teal selection:text-white">
+
+    <!-- STICKY NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-brand-blue/95 backdrop-blur-md border-b border-slate-800 shadow-lg transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center space-x-3">
+                    <div class="bg-brand-teal p-2.5 rounded-lg shadow-md shadow-brand-teal/20">
+                        <i class="fa-solid fa-shield-halved text-brand-blue text-xl md:text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl md:text-2xl font-extrabold text-white tracking-tight block">DataShield <span class="text-brand-teal">Africa</span></span>
+                    </div>
+                </div>
+                <!-- Desktop Nav -->
+                <nav class="hidden lg:flex space-x-8 text-sm font-medium">
+                    <a href="#about" class="text-slate-300 hover:text-brand-teal transition-colors py-2">Who We Are</a>
+                    <a href="#services" class="text-slate-300 hover:text-brand-teal transition-colors py-2">Services</a>
+                    <a href="#toolkit" class="text-slate-300 hover:text-brand-teal transition-colors py-2">Toolkit</a>
+                    <a href="#academy" class="text-slate-300 hover:text-brand-teal transition-colors py-2">Academy</a>
+                    <a href="#why-us" class="text-slate-300 hover:text-brand-teal transition-colors py-2">Why Choose Us</a>
+                    <a href="#resources" class="text-slate-300 hover:text-brand-teal transition-colors py-2">Free Resources</a>
+                </nav>
+                <!-- Desktop CTA -->
+                <div class="hidden lg:flex items-center">
+                    <a href="#contact" class="bg-brand-teal hover:bg-opacity-90 text-brand-blue font-bold px-5 py-2.5 rounded-lg shadow-md hover:shadow-brand-teal/20 transition-all transform hover:-translate-y-0.5 text-sm">
+                        Book Consultation
+                    </a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-btn" type="button" class="text-slate-400 hover:text-white focus:outline-none p-2" aria-label="Toggle Menu">
+                        <i id="menu-icon" class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-blue border-t border-slate-800">
+            <div class="px-4 pt-3 pb-6 space-y-3 shadow-inner">
+                <a href="#about" class="block text-slate-300 hover:text-brand-teal font-medium py-2 text-base transition-colors">Who We Are</a>
+                <a href="#services" class="block text-slate-300 hover:text-brand-teal font-medium py-2 text-base transition-colors">Services</a>
+                <a href="#toolkit" class="block text-slate-300 hover:text-brand-teal font-medium py-2 text-base transition-colors">Toolkit</a>
+                <a href="#academy" class="block text-slate-300 hover:text-brand-teal font-medium py-2 text-base transition-colors">Academy</a>
+                <a href="#why-us" class="block text-slate-300 hover:text-brand-teal font-medium py-2 text-base transition-colors">Why Choose Us</a>
+                <a href="#resources" class="block text-slate-300 hover:text-brand-teal font-medium py-2 text-base transition-colors">Free Resources</a>
+                <div class="pt-4 border-t border-slate-800">
+                    <a href="#contact" class="block w-full text-center bg-brand-teal text-brand-blue font-bold py-3 rounded-lg shadow-md">Book Consultation</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero-gradient relative min-h-[90vh] flex items-center justify-center text-white pt-12 pb-20">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-brand-blue/30 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                <div class="lg:col-span-8 space-y-6 text-left">
+                    <div class="inline-flex items-center space-x-2 bg-slate-800/60 border border-slate-700/50 backdrop-blur px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide text-brand-gold uppercase">
+                        <i class="fa-solid fa-earth-africa"></i> <span>Pan-African Executive Trust</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight lg:leading-none">
+                        Data Protection & <br class="hidden md:inline"><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-teal to-teal-300">Privacy Compliance</span> Solutions for African Organizations
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-300 font-normal max-w-3xl leading-relaxed">
+                        Helping businesses, NGOs, schools, healthcare providers, and government institutions achieve GDPR, ISO 27701, and local data protection compliance.
+                    </p>
+                    <div class="pt-4 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#contact" class="bg-brand-teal hover:bg-opacity-90 text-brand-blue text-center font-bold px-8 py-4 rounded-xl shadow-lg shadow-brand-teal/20 transition-all transform hover:-translate-y-0.5 text-base">
+                            Book a Consultation
+                        </a>
+                        <a href="#resources" class="bg-white/10 hover:bg-white/15 border border-white/20 text-center text-white font-semibold px-8 py-4 rounded-xl transition-all backdrop-blur text-base">
+                            Download Free Privacy Checklist
+                        </a>
+                    </div>
+                    <!-- Framework Tags -->
+                    <div class="pt-8 border-t border-slate-800 grid grid-cols-2 md:grid-cols-5 gap-4 text-xs tracking-wider uppercase font-semibold text-slate-400">
+                        <div class="flex items-center space-x-2"><i class="fa-regular fa-circle-check text-brand-teal"></i> <span>GDPR</span></div>
+                        <div class="flex items-center space-x-2"><i class="fa-regular fa-circle-check text-brand-teal"></i> <span>ISO 27701</span></div>
+                        <div class="flex items-center space-x-2"><i class="fa-regular fa-circle-check text-brand-teal"></i> <span>DPO Services</span></div>
+                        <div class="flex items-center space-x-2"><i class="fa-regular fa-circle-check text-brand-teal"></i> <span>Privacy Training</span></div>
+                        <div class="flex items-center space-x-2 col-span-2 md:col-span-1"><i class="fa-regular fa-circle-check text-brand-teal"></i> <span>Compliance Toolkits</span></div>
+                    </div>
+                </div>
+                <!-- Trust Indicators Sidebar Card -->
+                <div class="lg:col-span-4 bg-white/5 border border-white/10 backdrop-blur-md rounded-2xl p-6 sm:p-8 space-y-6">
+                    <h3 class="text-brand-gold text-sm font-bold tracking-widest uppercase">Core Mandates</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-brand-blue border border-slate-700/50 p-2.5 rounded-lg text-brand-teal mt-0.5"><i class="fa-solid fa-building-shield w-5 h-5 flex items-center justify-center"></i></div>
+                            <div><h4 class="font-bold text-white text-base">Privacy Compliance</h4><p class="text-slate-400 text-xs mt-0.5">Rigorous frameworks protecting consumer and institutional structures.</p></div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-brand-blue border border-slate-700/50 p-2.5 rounded-lg text-brand-teal mt-0.5"><i class="fa-solid fa-triangle-exclamation w-5 h-5 flex items-center justify-center"></i></div>
+                            <div><h4 class="font-bold text-white text-base">Risk Management</h4><p class="text-slate-400 text-xs mt-0.5">Advanced tactical threat mapping and structural gap assessment.</p></div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-brand-blue border border-slate-700/50 p-2.5 rounded-lg text-brand-teal mt-0.5"><i class="fa-solid fa-gavel w-5 h-5 flex items-center justify-center"></i></div>
+                            <div><h4 class="font-bold text-white text-base">Governance</h4><p class="text-slate-400 text-xs mt-0.5">Comprehensive administrative policy design and policy operationalization.</p></div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-brand-blue border border-slate-700/50 p-2.5 rounded-lg text-brand-teal mt-0.5"><i class="fa-solid fa-clipboard-check w-5 h-5 flex items-center justify-center"></i></div>
+                            <div><h4 class="font-bold text-white text-base">Audit Readiness</h4><p class="text-slate-400 text-xs mt-0.5">Continuous regulatory operational health monitoring for regulatory vetting.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT DATASHIELD AFRICA -->
+    <section id="about" class="py-24 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-brand-teal font-extrabold tracking-widest uppercase text-sm block">Who We Are</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue tracking-tight">
+                        Securing Trust for Sustainable Enterprise Architecture Across Africa
+                    </h2>
+                    <div class="w-20 h-1 bg-brand-gold rounded"></div>
+                </div>
+                <div class="lg:col-span-7 space-y-6">
+                    <p class="text-lg text-brand-darkGrey/90 leading-relaxed">
+                        DataShield Africa helps organizations build practical, scalable, and audit-ready privacy compliance programs. 
+                    </p>
+                    <p class="text-base text-brand-darkGrey/80 leading-relaxed">
+                        We provide high-impact privacy training, comprehensive compliance toolkits, expert virtual DPO support, detailed risk assessments, policy development, and targeted advisory services aligned perfectly with the GDPR, ISO 27701 international standards, and regional African data protection regimes.
+                    </p>
+                    <!-- Pillars Grid -->
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 pt-4">
+                        <div class="bg-brand-lightGrey border border-slate-100 p-4 rounded-xl text-center shadow-sm">
+                            <i class="fa-solid fa-award text-brand-teal text-xl mb-2 block"></i>
+                            <span class="font-bold text-sm text-brand-blue">Compliance Expertise</span>
+                        </div>
+                        <div class="bg-brand-lightGrey border border-slate-100 p-4 rounded-xl text-center shadow-sm">
+                            <i class="fa-solid fa-landmark text-brand-teal text-xl mb-2 block"></i>
+                            <span class="font-bold text-sm text-brand-blue">Governance Focus</span>
+                        </div>
+                        <div class="bg-brand-lightGrey border border-slate-100 p-4 rounded-xl text-center shadow-sm">
+                            <i class="fa-solid fa-list-check text-brand-teal text-xl mb-2 block"></i>
+                            <span class="font-bold text-sm text-brand-blue">Audit Readiness</span>
+                        </div>
+                        <div class="bg-brand-lightGrey border border-slate-100 p-4 rounded-xl text-center shadow-sm">
+                            <i class="fa-solid fa-shield text-brand-teal text-xl mb-2 block"></i>
+                            <span class="font-bold text-sm text-brand-blue">Risk Management</span>
+                        </div>
+                        <div class="bg-brand-lightGrey border border-slate-100 p-4 rounded-xl text-center shadow-sm col-span-2 md:col-span-2">
+                            <i class="fa-solid fa-globe text-brand-teal text-xl mb-2 block"></i>
+                            <span class="font-bold text-sm text-brand-blue">African Market Understanding</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION -->
+    <section id="services" class="py-24 bg-brand-lightGrey border-t border-b border-slate-100 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-teal font-extrabold tracking-widest uppercase text-sm block">Core Enterprise Capability</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue tracking-tight">Our Privacy & Data Protection Solutions</h2>
+                <p class="text-slate-500 text-base">Tailored architecture serving corporate compliance profiles, institutional requirements, and continental frameworks.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl border border-slate-200/60 p-8 shadow-sm hover:shadow-xl hover:border-brand-teal/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-lightGrey group-hover:bg-brand-blue text-brand-teal group-hover:text-white transition-all w-14 h-14 rounded-xl flex items-center justify-center mb-6 shadow-inner">
+                            <i class="fa-solid fa-user-tie text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-blue mb-3">Privacy Compliance Consulting</h3>
+                        <p class="text-sm text-brand-darkGrey/80 leading-relaxed mb-6">Structured regulatory gap assessments, contextualized milestone roadmaps, and programmatic implementation operational support.</p>
+                    </div>
+                    <a href="#contact" class="text-brand-teal font-semibold text-sm inline-flex items-center group-hover:text-brand-blue transition-colors">Request Scope <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl border border-slate-200/60 p-8 shadow-sm hover:shadow-xl hover:border-brand-teal/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-lightGrey group-hover:bg-brand-blue text-brand-teal group-hover:text-white transition-all w-14 h-14 rounded-xl flex items-center justify-center mb-6 shadow-inner">
+                            <i class="fa-solid fa-briefcase text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-blue mb-3">Data Protection Officer (DPO) Services</h3>
+                        <p class="text-sm text-brand-darkGrey/80 leading-relaxed mb-6">Virtual DPO deployment providing fractional elite expertise for complex infrastructure operations without internal overhead requirements.</p>
+                    </div>
+                    <a href="#contact" class="text-brand-teal font-semibold text-sm inline-flex items-center group-hover:text-brand-blue transition-colors">Request Scope <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl border border-slate-200/60 p-8 shadow-sm hover:shadow-xl hover:border-brand-teal/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-lightGrey group-hover:bg-brand-blue text-brand-teal group-hover:text-white transition-all w-14 h-14 rounded-xl flex items-center justify-center mb-6 shadow-inner">
+                            <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-blue mb-3">GDPR & ISO 27701 Training</h3>
+                        <p class="text-sm text-brand-darkGrey/80 leading-relaxed mb-6">Practical executive and functional workforce learning modules targeting risk management culture development across legal, operational, and development branches.</p>
+                    </div>
+                    <a href="#contact" class="text-brand-teal font-semibold text-sm inline-flex items-center group-hover:text-brand-blue transition-colors">Request Scope <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-white rounded-2xl border border-slate-200/60 p-8 shadow-sm hover:shadow-xl hover:border-brand-teal/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-lightGrey group-hover:bg-brand-blue text-brand-teal group-hover:text-white transition-all w-14 h-14 rounded-xl flex items-center justify-center mb-6 shadow-inner">
+                            <i class="fa-solid fa-radar text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-blue mb-3">Privacy Risk Assessments</h3>
+                        <p class="text-sm text-brand-darkGrey/80 leading-relaxed mb-6">Systemic structural audits mapping operational systems to catch liabilities, data leaks, and administrative single points of security failure.</p>
+                    </div>
+                    <a href="#contact" class="text-brand-teal font-semibold text-sm inline-flex items-center group-hover:text-brand-blue transition-colors">Request Scope <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                <!-- Service 5 -->
+                <div class="bg-white rounded-2xl border border-slate-200/60 p-8 shadow-sm hover:shadow-xl hover:border-brand-teal/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-lightGrey group-hover:bg-brand-blue text-brand-teal group-hover:text-white transition-all w-14 h-14 rounded-xl flex items-center justify-center mb-6 shadow-inner">
+                            <i class="fa-solid fa-chart-line text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-blue mb-3">Data Protection Impact Assessments (DPIA)</h3>
+                        <p class="text-sm text-brand-darkGrey/80 leading-relaxed mb-6">Structured formal assessments deployed prior to scaling high-risk system architectures or large-scale personal data processing activities.</p>
+                    </div>
+                    <a href="#contact" class="text-brand-teal font-semibold text-sm inline-flex items-center group-hover:text-brand-blue transition-colors">Request Scope <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                <!-- Service 6 -->
+                <div class="bg-white rounded-2xl border border-slate-200/60 p-8 shadow-sm hover:shadow-xl hover:border-brand-teal/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="bg-brand-lightGrey group-hover:bg-brand-blue text-brand-teal group-hover:text-white transition-all w-14 h-14 rounded-xl flex items-center justify-center mb-6 shadow-inner">
+                            <i class="fa-solid fa-file-signature text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-blue mb-3">Policy & Procedure Development</h3>
+                        <p class="text-sm text-brand-darkGrey/80 leading-relaxed mb-6">Production of legally defensible internal policy materials, data retention protocols, incident logs, and external transparency frameworks.</p>
+                    </div>
+                    <a href="#contact" class="text-brand-teal font-semibold text-sm inline-flex items-center group-hover:text-brand-blue transition-colors">Request Scope <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PRIVACY TOOLKIT SECTION -->
+    <section id="toolkit" class="py-24 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-teal font-extrabold tracking-widest uppercase text-sm block">Turnkey Deliverables</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue tracking-tight">Privacy Compliance Toolkit</h2>
+                <p class="text-slate-500 text-base">Everything Your Organization Needs to Build a Privacy Program.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Checklist / Features list -->
+                <div class="lg:col-span-5 bg-brand-lightGrey border border-slate-100 rounded-2xl p-8 space-y-6 shadow-inner">
+                    <h3 class="text-xl font-bold text-brand-blue tracking-tight">Included Core Assets</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>Privacy Policies</span></div>
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>Data Protection Policies</span></div>
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>Procedures & Frameworks</span></div>
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>Processing Registers</span></div>
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>Risk Registers</span></div>
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>DPIA Templates</span></div>
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>Data Breach Templates</span></div>
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>Compliance Checklists</span></div>
+                        <div class="flex items-center space-x-3 text-sm font-medium"><i class="fa-solid fa-square-check text-brand-teal text-lg"></i> <span>Audit Documentation</span></div>
+                    </div>
+                </div>
+
+                <!-- Pricing Cards Tier -->
+                <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="border border-slate-200 rounded-2xl p-6 bg-white flex flex-col justify-between shadow-sm relative">
+                        <div>
+                            <span class="text-xs uppercase tracking-wider font-extrabold text-slate-400 block mb-1">Starter</span>
+                            <h4 class="text-xl font-bold text-brand-blue mb-4">SME Launch</h4>
+                            <div class="w-8 h-1 bg-brand-teal rounded mb-4"></div>
+                            <p class="text-xs text-brand-darkGrey/70 leading-relaxed">Essential policy packs and operational registers designed explicitly for scaling regional businesses.</p>
+                        </div>
+                        <a href="#contact" class="mt-6 w-full text-center text-xs font-bold border border-brand-teal text-brand-teal hover:bg-brand-teal hover:text-brand-blue py-3 rounded-lg transition-colors">Request Info</a>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="border-2 border-brand-teal rounded-2xl p-6 bg-white flex flex-col justify-between shadow-md relative transform lg:-translate-y-2">
+                        <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-brand-teal text-brand-blue font-bold tracking-widest uppercase text-[10px] px-3 py-1 rounded-full shadow">Popular</div>
+                        <div>
+                            <span class="text-xs uppercase tracking-wider font-extrabold text-brand-teal block mb-1">Professional</span>
+                            <h4 class="text-xl font-bold text-brand-blue mb-4">Regional Enterprise</h4>
+                            <div class="w-8 h-1 bg-brand-teal rounded mb-4"></div>
+                            <p class="text-xs text-brand-darkGrey/70 leading-relaxed">Multi-framework templates incorporating localized African regulations alongside foundational GDPR systems.</p>
+                        </div>
+                        <a href="#contact" class="mt-6 w-full text-center text-xs font-bold bg-brand-teal text-brand-blue py-3 rounded-lg shadow-md hover:bg-opacity-95 transition-all">Request Info</a>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="border border-slate-200 rounded-2xl p-6 bg-white flex flex-col justify-between shadow-sm relative">
+                        <div>
+                            <span class="text-xs uppercase tracking-wider font-extrabold text-brand-gold block mb-1">Enterprise</span>
+                            <h4 class="text-xl font-bold text-brand-blue mb-4">Institutional</h4>
+                            <div class="w-8 h-1 bg-brand-gold rounded mb-4"></div>
+                            <p class="text-xs text-brand-darkGrey/70 leading-relaxed">Full corporate suite including complex industrial risk registers, custom audit workflows, and deep ISO mappings.</p>
+                        </div>
+                        <a href="#contact" class="mt-6 w-full text-center text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-50 py-3 rounded-lg transition-colors">Request Info</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-flex items-center space-x-2 bg-brand-blue hover:bg-opacity-95 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition-all">
+                    <span>Request Toolkit Information</span> <i class="fa-solid fa-arrow-right text-xs text-brand-teal"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TRAINING ACADEMY SECTION -->
+    <section id="academy" class="py-24 bg-brand-blue text-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-teal font-extrabold tracking-widest uppercase text-sm block">Capacity Enrichment</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Training & Capacity Building</h2>
+                <p class="text-slate-400 text-base">Upskilling strategic departments to turn operational compliance into a core institutional competitive advantage.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Course 1 -->
+                <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-brand-teal/50 transition-all">
+                    <div>
+                        <div class="text-brand-gold text-2xl mb-4"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h4 class="font-bold text-base mb-2">Privacy for Dummies</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Foundational operational baseline onboarding rules targeting general executive administration teams.</p>
+                    </div>
+                </div>
+                <!-- Course 2 -->
+                <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-brand-teal/50 transition-all">
+                    <div>
+                        <div class="text-brand-teal text-2xl mb-4"><i class="fa-solid fa-book-bookmark"></i></div>
+                        <h4 class="font-bold text-base mb-2">GDPR Fundamentals</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Deep mechanical study of the European standard and its operational impact on African business data links.</p>
+                    </div>
+                </div>
+                <!-- Course 3 -->
+                <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-brand-teal/50 transition-all">
+                    <div>
+                        <div class="text-brand-gold text-2xl mb-4"><i class="fa-solid fa-fingerprint"></i></div>
+                        <h4 class="font-bold text-base mb-2">ISO 27701 Foundation</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Technical alignment and structural execution parameters matching world-class PIMS frameworks.</p>
+                    </div>
+                </div>
+                <!-- Course 4 -->
+                <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-brand-teal/50 transition-all">
+                    <div>
+                        <div class="text-brand-teal text-2xl mb-4"><i class="fa-solid fa-circle-nodes"></i></div>
+                        <h4 class="font-bold text-base mb-2">Risk Assessment Workshop</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Practical deployment instruction detailing corporate matrix threat assessment execution workflows.</p>
+                    </div>
+                </div>
+                <!-- Course 5 -->
+                <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-brand-teal/50 transition-all">
+                    <div>
+                        <div class="text-brand-gold text-2xl mb-4"><i class="fa-solid fa-user-shield"></i></div>
+                        <h4 class="font-bold text-base mb-2">Data Protection Officer Training</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Comprehensive curriculum tracking specialized legal obligations, case handling, and audit defense protocols.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-block bg-brand-teal hover:bg-opacity-90 text-brand-blue font-bold px-8 py-4 rounded-xl shadow-lg transition-all">
+                    Request Training Proposal
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. WHY CHOOSE DATASHIELD AFRICA -->
+    <section id="why-us" class="py-24 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-brand-teal font-extrabold tracking-widest uppercase text-sm block">Our Advantage</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue tracking-tight">The Preferred Privacy Partner for High-Stakes African Sectors</h2>
+                    <p class="text-slate-500 text-base leading-relaxed">
+                        We blend high-level international data sovereignty frameworks with the specific corporate realities of operating across unique African compliance environments.
+                    </p>
+                </div>
+                
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="flex space-x-4">
+                        <div class="text-brand-teal text-xl mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                        <div><h4 class="font-extrabold text-brand-blue text-base">Practical Approach</h4><p class="text-sm text-slate-500 mt-1">We bypass purely academic advisory loops to deploy hyper-functional, clear operational assets.</p></div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="text-brand-teal text-xl mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                        <div><h4 class="font-extrabold text-brand-blue text-base">African Market Focus</h4><p class="text-sm text-slate-500 mt-1">Built specifically to address changing domestic compliance mandates across individual jurisdictions.</p></div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="text-brand-teal text-xl mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                        <div><h4 class="font-extrabold text-brand-blue text-base">International Standards</h4><p class="text-sm text-slate-500 mt-1">Complete alignment with Tier-1 regimes including ISO/IEC 27701 and global GDPR controls.</p></div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="text-brand-teal text-xl mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                        <div><h4 class="font-extrabold text-brand-blue text-base">Affordable Compliance</h4><p class="text-sm text-slate-500 mt-1">Tiered engagement programs designed to support growing SMEs alongside major legacy institutions.</p></div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="text-brand-teal text-xl mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                        <div><h4 class="font-extrabold text-brand-blue text-base">Audit-Ready Documentation</h4><p class="text-sm text-slate-500 mt-1">Defensible data trails built meticulously to survive intense oversight investigation cycles.</p></div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="text-brand-teal text-xl mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                        <div><h4 class="font-extrabold text-brand-blue text-base">Scalable Across Borders</h4><p class="text-sm text-slate-500 mt-1">Centralized governance platforms designed to support diversified operations in multiple countries.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. RESOURCES SECTION -->
+    <section id="resources" class="py-24 bg-brand-lightGrey border-t border-b border-slate-100 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-brand-teal font-extrabold tracking-widest uppercase text-sm block">Knowledge Hub</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-blue tracking-tight">Free Resources</h2>
+                <p class="text-slate-500 text-base">Acquire practical insights to evaluate your compliance stance and build clear risk management baselines.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Resource 1 -->
+                <div class="bg-white rounded-xl border border-slate-200/60 p-6 shadow-sm flex flex-col justify-between group hover:border-brand-teal transition-all">
+                    <div>
+                        <div class="text-slate-400 group-hover:text-brand-teal transition-colors text-3xl mb-4"><i class="fa-regular fa-file-pdf"></i></div>
+                        <h4 class="font-bold text-sm text-brand-blue leading-snug">10 Privacy Documents Every SME Needs</h4>
+                    </div>
+                    <button class="mt-6 flex items-center space-x-2 text-xs font-bold text-brand-teal uppercase tracking-wide group-hover:text-brand-blue transition-colors"><span>Download</span> <i class="fa-solid fa-download"></i></button>
+                </div>
+                <!-- Resource 2 -->
+                <div class="bg-white rounded-xl border border-slate-200/60 p-6 shadow-sm flex flex-col justify-between group hover:border-brand-teal transition-all">
+                    <div>
+                        <div class="text-slate-400 group-hover:text-brand-teal transition-colors text-3xl mb-4"><i class="fa-regular fa-file-excel"></i></div>
+                        <h4 class="font-bold text-sm text-brand-blue leading-snug">GDPR Readiness Checklist</h4>
+                    </div>
+                    <button class="mt-6 flex items-center space-x-2 text-xs font-bold text-brand-teal uppercase tracking-wide group-hover:text-brand-blue transition-colors"><span>Download</span> <i class="fa-solid fa-download"></i></button>
+                </div>
+                <!-- Resource 3 -->
+                <div class="bg-white rounded-xl border border-slate-200/60 p-6 shadow-sm flex flex-col justify-between group hover:border-brand-teal transition-all">
+                    <div>
+                        <div class="text-slate-400 group-hover:text-brand-teal transition-colors text-3xl mb-4"><i class="fa-regular fa-file-lines"></i></div>
+                        <h4 class="font-bold text-sm text-brand-blue leading-snug">ISO 27701 Starter Guide</h4>
+                    </div>
+                    <button class="mt-6 flex items-center space-x-2 text-xs font-bold text-brand-teal uppercase tracking-wide group-hover:text-brand-blue transition-colors"><span>Download</span> <i class="fa-solid fa-download"></i></button>
+                </div>
+                <!-- Resource 4 -->
+                <div class="bg-white rounded-xl border border-slate-200/60 p-6 shadow-sm flex flex-col justify-between group hover:border-brand-teal transition-all">
+                    <div>
+                        <div class="text-slate-400 group-hover:text-brand-teal transition-colors text-3xl mb-4"><i class="fa-regular fa-file-waveform"></i></div>
+                        <h4 class="font-bold text-sm text-brand-blue leading-snug">Privacy Risk Assessment Template</h4>
+                    </div>
+                    <button class="mt-6 flex items-center space-x-2 text-xs font-bold text-brand-teal uppercase tracking-wide group-hover:text-brand-blue transition-colors"><span>Download</span> <i class="fa-solid fa-download"></i></button>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <button class="bg-transparent border-2 border-brand-blue hover:bg-brand-blue hover:text-white text-brand-blue font-bold px-8 py-4 rounded-xl shadow-sm transition-all">
+                    Download Resources Suite
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Info pane -->
+                <div class="lg:col-span-4 space-y-8">
+                    <div>
+                        <span class="text-brand-teal font-extrabold tracking-widest uppercase text-sm block mb-2">Initiate Engagement</span>
+                        <h2 class="text-3xl font-extrabold text-brand-blue tracking-tight">Get Started</h2>
+                        <div class="w-12 h-1 bg-brand-gold rounded mt-3"></div>
+                    </div>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        Connect with senior compliance engineers to map your operational data safety strategy and build audit defenses.
+                    </p>
+                    <div class="space-y-4 pt-4 text-sm font-medium border-t border-slate-100">
+                        <div class="flex items-center space-x-3 text-slate-600">
+                            <i class="fa-solid fa-envelope text-brand-teal text-base w-5"></i>
+                            <span>compliance@datashield.africa</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-slate-600">
+                            <i class="fa-brands fa-whatsapp text-brand-teal text-base w-5"></i>
+                            <span>+27 (0) 11 555 0199</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-slate-600">
+                            <i class="fa-brands fa-linkedin text-brand-teal text-base w-5"></i>
+                            <span>/company/datashield-africa</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-slate-600">
+                            <i class="fa-solid fa-map-location-dot text-brand-teal text-base w-5"></i>
+                            <span>Africa-wide Services</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form pane -->
+                <div class="lg:col-span-8 bg-brand-lightGrey border border-slate-100 p-8 rounded-2xl shadow-xl">
+                    <form id="consultation-form" class="space-y-6" onsubmit="return validateForm(event)">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Full Name *</label>
+                                <input type="text" id="name" required class="w-full bg-white border border-slate-200 focus:border-brand-teal focus:ring-1 focus:ring-brand-teal rounded-lg p-3 text-sm transition-all outline-none">
+                            </div>
+                            <div>
+                                <label for="org" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Organization *</label>
+                                <input type="text" id="org" required class="w-full bg-white border border-slate-200 focus:border-brand-teal focus:ring-1 focus:ring-brand-teal rounded-lg p-3 text-sm transition-all outline-none">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                            <div>
+                                <label for="country" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Country *</label>
+                                <input type="text" id="country" required class="w-full bg-white border border-slate-200 focus:border-brand-teal focus:ring-1 focus:ring-brand-teal rounded-lg p-3 text-sm transition-all outline-none">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Email Address *</label>
+                                <input type="email" id="email" required class="w-full bg-white border border-slate-200 focus:border-brand-teal focus:ring-1 focus:ring-brand-teal rounded-lg p-3 text-sm transition-all outline-none">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Phone Number *</label>
+                                <input type="tel" id="phone" required class="w-full bg-white border border-slate-200 focus:border-brand-teal focus:ring-1 focus:ring-brand-teal rounded-lg p-3 text-sm transition-all outline-none">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="service" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Service Interested In *</label>
+                            <select id="service" required class="w-full bg-white border border-slate-200 focus:border-brand-teal focus:ring-1 focus:ring-brand-teal rounded-lg p-3 text-sm transition-all outline-none text-slate-700">
+                                <option value="">Select a compliance solution...</option>
+                                <option value="consulting">Privacy Compliance Consulting</option>
+                                <option value="dpo">Virtual DPO Services</option>
+                                <option value="training">GDPR & ISO 27701 Training</option>
+                                <option value="risk">Privacy Risk Assessments</option>
+                                <option value="dpia">Data Protection Impact Assessments (DPIA)</option>
+                                <option value="policy">Policy & Procedure Development</option>
+                                <option value="toolkit">Compliance Toolkit Purchase</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Message Description *</label>
+                            <textarea id="message" rows="4" required class="w-full bg-white border border-slate-200 focus:border-brand-teal focus:ring-1 focus:ring-brand-teal rounded-lg p-3 text-sm transition-all outline-none"></textarea>
+                        </div>
+                        
+                        <!-- Client-side notification target -->
+                        <div id="form-feedback" class="hidden text-sm p-4 rounded-lg font-semibold"></div>
+
+                        <div>
+                            <button type="submit" class="w-full bg-brand-teal hover:bg-opacity-90 text-brand-blue font-bold py-4 rounded-xl shadow-lg transition-all text-center">
+                                Book Consultation
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/9665575967028?text=Hello%20DataShield%20Africa%2C%20I%20would%20like%20more%20information%20about%20your%20privacy%20compliance%20services." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:bg-opacity-90 transition-transform transform hover:scale-110 group"
+       aria-label="Contact via WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span class="absolute right-16 bg-slate-900 text-white text-xs px-3 py-1.5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-md pointer-events-none">Chat with an Expert</span>
+    </a>
+
+    <!-- 10. PRIVACY NOTICE SECTION -->
+    <section class="bg-brand-lightGrey py-12 border-t border-slate-200/60 text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+            <h4 class="font-bold text-slate-700 uppercase tracking-wider text-[11px]">Privacy Notice</h4>
+            <p class="leading-relaxed max-w-5xl">
+                DataShield Africa is committed to protecting your privacy and personal information. Any information submitted through this website will be used solely for responding to inquiries, providing requested services, and improving customer experience. We do not sell or share personal information with unauthorized third parties. By using this website, you consent to the collection and processing of information in accordance with applicable data protection laws.
+            </p>
+            <div class="flex space-x-4 font-semibold text-brand-teal">
+                <a href="#" class="hover:underline">Privacy Policy</a>
+                <span>•</span>
+                <a href="#" class="hover:underline">Cookie Policy</a>
+                <span>•</span>
+                <a href="#" class="hover:underline">Terms of Use</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="bg-brand-blue text-slate-400 py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 mb-12">
+            <!-- Col 1 Brand -->
+            <div class="md:col-span-4 space-y-4">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-brand-teal p-2 rounded-lg">
+                        <i class="fa-solid fa-shield-halved text-brand-blue text-xl"></i>
+                    </div>
+                    <span class="text-xl font-bold text-white tracking-tight">DataShield <span class="text-brand-teal">Africa</span></span>
+                </div>
+                <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
+                    Protecting Privacy. Building Trust. Across Africa.
+                </p>
+                <div class="flex space-x-4 pt-2">
+                    <a href="https://wa.me/27115550199" class="hover:text-white transition-colors text-lg" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="hover:text-white transition-colors text-lg" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <!-- Col 2 Navigation Links -->
+            <div class="md:col-span-4 space-y-3">
+                <h5 class="text-white text-xs font-bold tracking-widest uppercase">Navigation</h5>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#about" class="hover:text-brand-teal transition-colors">Who We Are</a></li>
+                    <li><a href="#services" class="hover:text-brand-teal transition-colors">Compliance Solutions</a></li>
+                    <li><a href="#toolkit" class="hover:text-brand-teal transition-colors">Compliance Toolkit</a></li>
+                    <li><a href="#academy" class="hover:text-brand-teal transition-colors">Training Academy</a></li>
+                    <li><a href="#resources" class="hover:text-brand-teal transition-colors">Free Resources Hub</a></li>
+                </ul>
+            </div>
+            <!-- Col 3 Services Deep link -->
+            <div class="md:col-span-4 space-y-3">
+                <h5 class="text-white text-xs font-bold tracking-widest uppercase">Framework Services</h5>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#services" class="hover:text-brand-teal transition-colors">GDPR Gap Architecture Mapping</a></li>
+                    <li><a href="#services" class="hover:text-brand-teal transition-colors">ISO/IEC 27701 Implementation</a></li>
+                    <li><a href="#services" class="hover:text-brand-teal transition-colors">Fractional Virtual DPO Support</a></li>
+                    <li><a href="#services" class="hover:text-brand-teal transition-colors">Data Protection Impact Assessment</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
+            <p>© 2026 DataShield Africa. All Rights Reserved.</p>
+            <div class="flex space-x-4 mt-4 sm:mt-0">
+                <a href="#" class="hover:text-slate-400 transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-slate-400 transition-colors">Cookie Policy</a>
+                <a href="#" class="hover:text-slate-400 transition-colors">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTION SCRIPTS -->
+    <script>
+        // Interactive Mobile Responsive Menu Handle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if(isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.replace('fa-bars', 'fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+            }
+        });
+
+        // Auto Close Mobile Navigation Menu on Target Anchors Selection
+        const navLinks = mobileMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.add('hidden');
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+
+        // Basic Contact Form Interactivity Validation State Feedback
+        function validateForm(event) {
+            event.preventDefault();
+            const feedback = document.getElementById('form-feedback');
+            
+            // Simulation validation visual state feedback triggers
+            feedback.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'bg-green-50', 'text-green-700');
+            feedback.classList.add('bg-green-50', 'text-green-700', 'block');
+            feedback.innerHTML = '<i class="fa-solid fa-circle-check mr-2"></i> Thank you! Your consultation request has been logged successfully. A senior compliance specialist will connect with you within 24 hours.';
+            
+            document.getElementById('consultation-form').reset();
+            return false;
+        }
+    </script>
+</body>
+</html>
